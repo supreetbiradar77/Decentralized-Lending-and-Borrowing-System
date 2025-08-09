@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# React build outputs
+client/build/
+client/.cache/
+client/dist/
+
+# Truffle build outputs
+client/src/contracts/
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# Env files
+.env
+
+# OS-specific
+.DS_Store
+Thumbs.db
